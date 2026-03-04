@@ -1,0 +1,41 @@
+Personal Bio & Motivation
+Identity: Aspiring Software Engineer & UI/UX Designer. Junior at Santa Clara University.
+
+Mission: Pushing boundaries to see ideas come to life and impact people.
+
+Core Philosophy: Intense curiosity and a user-focused mindset. I believe great software is built at the intersection of intuitive design and powerful code.
+
+Passions: Exploring the newest advancements in AI/ML, participating in ambitious hackathons, and constant self-improvement.
+
+Contact Info
+Phone Number: 510-921-1959
+Email Address: nikh.vinod@gmail.com
+
+Education
+Santa Clara University (Expected June 2027)
+
+Major: B.S. in Computer Science (Emphasis in Data Science).
+
+Minor: Mathematics.
+
+Key Coursework: Algorithms, Data Mining, Operating Systems, Linear Algebra, Probability & Statistics.
+
+Leadership: Industry Liaison for ACM; Resident Assistant (Sept 2024 - June 2025).
+
+Technical Skillset
+Languages: Python, JavaScript, TypeScript, Java, C++, C.
+
+Frameworks: React.js, Node.js, Next.js, React Native, Flutter, FastAPI, Flask.
+
+Cloud & Tools: AWS (Lambda, S3, API Gateway), GCP, Firebase, PostgreSQL, Supabase, WebRTC, Git.
+
+Design: Expert in UI/UX Design using Figma and Miro; focused on end-to-end user flows and developer handoff.
+
+Professional Highlights
+Way.com (SWE Intern Consultant): Developed a 360° vehicle inspection mobile app using React Native and WebRTC. Integrated Gen AI for real-time damage cost assessment.
+
+JIFFY.ai (Full-Stack Intern Consultant): Built the "Finley" investment app using Flutter. Integrated Plaid, Google Places, and Twilio. Deployed microservices via AWS Lambda.
+
+Bhailog (UI/UX Designer): Led the entire design process from user research to production-ready UI.
+
+Haggle (Project): 1st Place Winner @ xAI Hackathon. Built an autonomous voice negotiation agent using Grok LLM and Twilio. Gained 500k+ views on the project demo.
